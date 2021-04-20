@@ -13,7 +13,7 @@ Would be a good thing to try out and learn these upcoming weeks.
 ### Libraries 
 #### Mongoose
 Mongoose is an Object Data Modeling library that makes queries to MongoDB easier.  
-It seems like most of the information I can find on MongoDB and the connection to Node/Express servers has them communicating with use of Mongoose.  Mongoose has several interesting features among which different schemes and models that outline the stored information.  
+It seems like most of the information I can find on MongoDB and the connection to Node/Express servers has them communicating with use of Mongoose.   Mongoose has several interesting features among which different schemes and models that outline the stored information.  
 I can definitely use something like Mongoose and it might be interesting to learn as well.  
 
 #### Authentication
