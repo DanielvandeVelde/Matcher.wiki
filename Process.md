@@ -9,6 +9,6 @@ If I need it it seems like Mongoose is used most as a Object Data Modeling libra
 I also maybe want to try Handlebars, I've heard good things about it and so far I've only used Jade, EJS and Pug.  
 Would be a good thing to try out and learn these upcoming weeks.  
 Next to that I've been looking at a way of authenticating/logging-in and out.  
-Passport or bcrypt+Json Web Token seem to be the most common chosen options.  
+Passport, bcrypt, Json Web Token seem to be the most common chosen options.  
 
 ## Week 2
