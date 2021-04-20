@@ -30,7 +30,7 @@ More scenarios will be added when more functionalities seem reasonable, when fun
 *When:* the user looks for matches  
 *Then* he should see a list of other users fitting his criteria  
 
-**Scenario:** User wants information on a specific user
+**Scenario:** User wants information on a specific user  
 *Given:* the user is logged in on Matcher  
-*When:* the user choses a user from the list of matches
+*When:* the user choses a user from the list of matches  
 *Then* he should see the profile of the chosen user with detailed information  
