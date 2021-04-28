@@ -1,7 +1,8 @@
+# Research
 This is some research on the libraries I'm using.  
 It's always good to explain what I'm using, why I'm using it, alternatives and to show that I know what it does/can do for me.  
 
-# Templating engine: Handlebars
+## Templating engine: Handlebars
 The templating engine of my choice is Handlebars.  
 This is a well thought out decision but for a rather strange reason.  
 I've used EJS before, even wrote a little tutorial on it.  
@@ -12,7 +13,7 @@ So that means this would be the perfect opportunity to try something new and see
 Handlebars is a templating engine which means in dynamically generates HTML pages thanks to some minimal logic such as variables that will set up the content.  
 It's an extension of Mustache which is fully logic-less, Handlebars isn't since it adds helpers such as `if` and `each` which are of course very helpful.  
 
-# MongoDB & Mongoose
+## MongoDB & Mongoose
 Mongoose is an Object Data Modeling library and will help me manage my MongoDB Atlas database.  
 MongoDB is a database that stores... ~~data~~ documents with a dynamic structure.  
 All these documents are saved inside a collection, which I then can address to access them.  
@@ -25,12 +26,12 @@ I might not use any of them, but I wanted to mention them to show how powerful M
 It will let me define schemas, create a model based on them and then map that to the MongoDB database.  
 Then I can access those through Mongoose and query, edit, save or delete these easier.  
 
-# Passport
+## Passport
 Passport is authentication middleware to authenticate requests.  
 That's pretty much it.  
 I've used express-session before, but from my research it seems like a lot of people are using passport now.  
 I see no reason not to try it out.  
 
-# Bcrypt 
+## Bcrypt 
 Pretty much the same as I said with password.  
 I used argon2 in the past, but looking at what other people are using I'm finding a lot of bcrypt/bcryptjs.  
