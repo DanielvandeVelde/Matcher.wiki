@@ -3,7 +3,7 @@
 ## New plan
 I'm making a site that matches people by their preference of which area/country they want to travel to.  
 This seems like a better idea than my old one since it has a clear target audience.  
-It's also in my opinion a better idea, more fun to make and probably easier to actually create than my old idea.  
+It's also in my opinion a better idea, more fun to make and probably an easier 'algorythm' to actually create than my old idea.  
 
 <details>
 <summary> Old idea </summary>
