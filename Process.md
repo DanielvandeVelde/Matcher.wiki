@@ -26,4 +26,20 @@ There do however also seems to be a lot of negatives to it. I'll definitely have
 Passport.js is a middleware for authentication and supports both session and JWT.  This one pops up a lot as well so it might be interesting to look at it and see if it's useful in any way for my needs.  
 
 ## Week 2  
-Time to implement the research?
+I did some more research on the things I mentioned in the last part.  
+And because it's important for educational purposes I wrote it all down too!  
+Next to that I also implemented my research.  
+The technical side is now working (well enough for now, anyway)  
+I added some wireframes I was missing before and updated my README to actually look like one.  
+
+## Week 3
+Worked some more on the technical part so my code looks cleaner.  
+Also, finally committing and pushing it to GitHub.  
+I notice I've been doing that less now that I only have a meeting once a week.  
+Making a note for myself to do daily commits & pushes.  
+I did some expanding on requirementslist as well.
+
+## TODO: Week 4
+I'm thinking about implementing some more features.  
+Maybe adding some build scripts.  
+Improving performance and other good PWA things.  
