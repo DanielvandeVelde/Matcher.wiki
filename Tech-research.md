@@ -33,5 +33,6 @@ I've used express-session before, but from my research it seems like a lot of pe
 I see no reason not to try it out.  
 
 ## Bcrypt 
-Pretty much the same as I said with password.  
+Pretty much the same as I said with passport.  
 I used argon2 in the past, but looking at what other people are using I'm finding a lot of bcrypt/bcryptjs.  
+Technically it's just password hashing.  
