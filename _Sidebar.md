@@ -5,10 +5,15 @@
 * [Requirements](https://github.com/DanielvandeVelde/Matcher/wiki/Requirements)
 * [Wireframes](https://github.com/DanielvandeVelde/Matcher/wiki/Wireframes)
 
-###
+### Configuration
 
 * [Text Editor](https://github.com/DanielvandeVelde/Matcher/wiki/Text%20Editor)
 * [Deployment](https://github.com/DanielvandeVelde/Matcher/wiki/Deployment)
+
+### Server-side
+
+* [Templating Engine](https://github.com/DanielvandeVelde/Matcher/wiki/Templating%20Engine)
+* [Database Structure](https://github.com/DanielvandeVelde/Matcher/wiki/Database%20Structure)
 
 ### Meta
 
