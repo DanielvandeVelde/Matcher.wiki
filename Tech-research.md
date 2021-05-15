@@ -36,3 +36,9 @@ I see no reason not to try it out.
 Pretty much the same as I said with passport.  
 I used argon2 in the past, but looking at what other people are using I'm finding a lot of bcrypt/bcryptjs.  
 Technically it's just password hashing.  
+
+## Leaflet
+After looking how I could use Google Maps I figured out that there's no way to do so without setting up payment details.  
+I therefore went looking for alternatives and found HERE, Mapbox and Leaflet. 
+Leaflet seems to be an open-source library that would be great for my needs, it even has a little quick-start guide to get me going.  
+The only thing I need for it is MapBox key that I can get for free without giving any information (or billing info) so that's the way I'm headed.  
