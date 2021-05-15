@@ -17,7 +17,14 @@ I thought about showing a map with where our users wanted to go, but felt like t
 <kbd>![register wireframe](https://raw.githubusercontent.com/DanielvandeVelde/Matcher/master/docs/register.png "register wireframe")</kbd>
 
 Registering is of course a big part of a website where you want constant identity. 
-Here I choose to also let the user fill out some other fields including uploading a photo and already asking him where he wanted to visit.   
+Here I chose to just let the user register a username & password and to ask all the other information later on.  
+
+## Create 
+
+<kbd>![create wireframe](https://raw.githubusercontent.com/DanielvandeVelde/Matcher/master/docs/create.png "create wireframe")</kbd>
+
+The second step is to create a profile for yourself. 
+Here you provide the data to have a great profile and important information, so you can find matches and matches can find you.  
 
 ## Login
 
