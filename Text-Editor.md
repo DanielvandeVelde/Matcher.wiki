@@ -1,5 +1,7 @@
 # Text Editor
 
+<kbd>![code editor](https://raw.githubusercontent.com/DanielvandeVelde/Matcher/master/docs/editor.png "code editor")</kbd>
+
 I'm using [Visual Studio Code](https://code.visualstudio.com/)  
 I used Atom before this, but all the senior developers at my internship were using this so I switched over like the sheep I am.  
 I really like the built-in Terminal and Problems switch so I can run my code and also keep an eye on any possible problems in the linter.
