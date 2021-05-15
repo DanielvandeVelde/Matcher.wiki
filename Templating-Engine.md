@@ -41,7 +41,7 @@ Objects and adn the value of their keys can be reached in the same way:
 `{{ObjectName.ObjectKey}}`
 
 Pasting raw characters can be done with 3 braces/curly brackets: `{{{variable}}}`  
-Or html-escaped by using two: {{variable}}  
+Or html-escaped by using two: `{{variable}}`  
 
 I also use the `if` syntax, I used the `each` but later created a helper for that part of the template.  
 A combined example of this is:  
