@@ -16,22 +16,22 @@ More scenarios will be added when more functionalities seem reasonable, when fun
 *And* and enters the correct password as his password  
 *Then* he should be logged-in and redirected to the homepage  
 
-**Scenario:** User wants to log out of their account
+**Scenario:** User wants to log out of their account  
 *Given:* the user is logged in on Matcher  
 *When:* the user clicks the log-out button  
 *Then* he should be logged-out and redirected to the homepage  
 
-**Scenario:** User wants to update their profile information
+**Scenario:** User wants to update their profile information  
 *Given:* the user is logged in on Matcher    
 *When:* the user clicks to edit their profile  
 *Then* he should be able to edit fields on their profile  
 
-**Scenario:** User wants to find other users 
+**Scenario:** User wants to find other users   
 *Given:* the user is logged in on Matcher    
 *When:* the user looks for matches  
 *Then* he should see a list of other users fitting his criteria  
 
-**Scenario:** User wants information on a specific user  
+**Scenario:** User wants information on a specific user    
 *Given:* the user is logged in on Matcher  
 *When:* the user choses a user from the list of matches  
 *Then* he should see the profile of the chosen user with detailed information  
