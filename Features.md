@@ -135,9 +135,41 @@ The user can then click it as a form of confirmation that they really want to go
 
 When a non-user is viewing a profile they get a message stating that they need to sign-up before viewing other profiles.  
 If anyone tries to edit a profile that isn't theirs they get send back to the profile of that user.  
-If a user sends a profile update request it will always update their profile.
+If there is no user for that username, only a logged-in user will be told that information.  
+Also if a user sends a profile update request it will always update their profile.
 
-Viewing a profile uses a couple of helpers that create an interesting looking profile.  
+```hbs
+{{#if user}}
+  {{#if profile}}
+    <h1>Profile of {{profile._doc.username}}</h1>
+    {{#if owner}}
+      <i>This is how others view your profile<a
+          href="/edit/{{user._doc.username}}"
+        >Edit</a></i>
+    {{/if}}
+    <p>Member since: {{{formatDate profile._doc.date}}}</p>
+    <p>Name: {{profile._doc.name}}</p>
+    <p>Age: {{profile._doc.age}}</p>
+    <p>Gender: {{profile._doc.gender}}</p>
+    <p>Looking for: {{profile._doc.looking}}</p>
+    <h2>Their favorite spot is:
+      {{{calculateDistance user profile}}}
+      km away from yours!</h2>
+    <section id="mapContainer"></section>
+    <a href="mailto:{{profile._doc.email}}">Send an email to:
+      {{profile._doc.email}}</a>
+    <script src="/js/createLeafletMap.js"></script>
+    {{{mapFunctionalities profile false false}}}
+  {{else}}
+    <h1>Profile not found</h1>
+    <p>No user found with that username</p>
+  {{/if}}
+{{else}}
+  <p>Please sign-up to view information about one of our users</p>
+{{/if}}
+```
+
+As you can see viewing a profile uses a couple of helpers that create an interesting looking profile.  
 While registering the database also stores the date that the profile is created.  
 This will be shown on the user's profile thanks to a handy little helper I wrote that creates something human readable from a datestring.  
 ```js
