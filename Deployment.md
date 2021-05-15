@@ -22,4 +22,12 @@ This is so when I push my newest version Heroku will automatically build and dep
 
 Since I'm using .dotenv I also add config variables in Heroku.  
 An example of these can be seen in the [.env-example](https://raw.githubusercontent.com/DanielvandeVelde/Matcher/main/.env.example)
-Even without those you will always need to set a dynamic PORT for Heroku since it likes to use its own and won't run otherwise.  
+Even without those you will always need to set a dynamic PORT for Heroku since it likes to use its own and won't run otherwise. 
+
+## Problems
+
+There was a big little problem that I didn't realize before creating this application that would have some consequences.  
+It turns out that Heroku can't properly hold images since it will reboot itself every deployment/so often.  
+Storing a blob in mongodb would be possible but a very annoying and slow way of storing images.  
+For this reason I have decided not to include uploading images and just focused on the rest.  
+ 
