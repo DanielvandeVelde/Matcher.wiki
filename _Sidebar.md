@@ -8,7 +8,6 @@
 ###
 
 * [Text Editor](https://github.com/DanielvandeVelde/Matcher/wiki/Text%20Editor)
-* [Linters](https://github.com/DanielvandeVelde/Matcher/wiki/Linters)
 * [Deployment](https://github.com/DanielvandeVelde/Matcher/wiki/Deployment)
 
 ### Meta
