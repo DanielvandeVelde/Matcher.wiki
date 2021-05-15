@@ -22,3 +22,4 @@ This is so when I push my newest version Heroku will automatically build and dep
 
 Since I'm using .dotenv I also add config variables in Heroku.  
 An example of these can be seen in the [.env-example](https://raw.githubusercontent.com/DanielvandeVelde/Matcher/main/.env.example)
+Even without those you will always need to set a dynamic PORT for Heroku since it likes to use its own and won't run otherwise.  
