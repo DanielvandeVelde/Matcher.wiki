@@ -51,6 +51,62 @@ They can then use the login-form to log-in to the application and view everythin
 **Feature:** Viewing other users based on criteria  
 
 The overview was the most fun to create database-wise.  
+I had never worked with Mongoose before and structuring the queries was a lot of fun.  
+At first I tried my hand with creating queries for the register-part of the application and the overview was just a `.find()`-dump of all the users.  
+
+With the use of the latitude and longitude [GeoJSON](https://mongoosejs.com/docs/geojson.html) I could request Mongoose for users near the one currently viewing the overview.  
+With Mongoose I could set up a Point Schema and make GeoSpatial queries.  
+I created a 2dsphere Index and with that I was ready to use some cool MongoDB query operators.  
+I used [$near](https://docs.mongodb.com/v4.0/reference/operator/query/near/#op._S_near) for which I could give a couple of parameters that could get data from the database that fit those criteria.  
+```
+{
+   <location field>: {
+     $near: {
+       $geometry: {
+          type: "Point" ,
+          coordinates: [ <longitude> , <latitude> ]
+       },
+       $maxDistance: <distance in meters>,
+       $minDistance: <distance in meters>
+     }
+   }
+}
+```
+
+I set the max-distance to something I felt comfortable with.  
+For travelling and viewing the most users the `$maxDistance` would be set to 250000 meters or 250km.  
+This allowed most users to not only view one city but also the area around it.  
+In the case of The Netherlands, you basically envelop the entire thing.  
+
+After I had that query sorted I added more to the registration form to keep things interesting for me.  
+I tried out these queries, succeeded so I wanted to attempt more and preferably more difficult queries.
+It was possible to chain queries by just mentioning them in the parameter-object of the `.find({})` request.  
+I used the option `$ne` which stands for 'not equal' to exclude the user themselves from any query (which could happen).  
+I added the viewing users gender to the preference area, to find users that had a preference for the viewers gender.  
+However since there are also users that don't have a preference I used `$in` which checks for users that have either the viewing users gender or 'No preference'.  
+Lastly if the viewing user themselves had a preference it would be added to the request as well.  
+This I couldn't chain in the same way (or couldn't find it...) and I created an if-statement:
+
+```js
+const request {<other params>}
+
+if (req.user.looking !== "No preference") {
+  request["gender"] = req.user.looking;
+}
+
+User.find(request).exec(() => {});
+```
+
+That completely structures the request we're making to create the information on the overview.  
+
+To make it easier for the user with Javascript I also added a colored marker to show the user where they themselves have put the pin.  
+This felt unneeded for pages like the profile, but when there are a lot of pins visible on the overview-map it would be nice to easily see where you stated you wanted to go to.  
+To add the user information to the template I concatinated that information to the current information that's being send to the templating engine:
+```js
+const content = [req.user].concat(databaseData);
+```
+Which put the user's data as first in the list for the overview. 
+Using the helpers I have created this first item would always be the one that would be shown in red.  
 
 
 ## Profile
@@ -83,7 +139,7 @@ handlebarsHelpers.formatDate = ( exampleDateStringFromDatabase ) => {
 Next to that I also had the pleasure of finding a [Stack overflow question from 2008](https://stackoverflow.com/a/21623206) that helped me solve another part of progressive enhancement I had.  
 I wanted to tell the viewer of a profile what spot that user had picked to go to.  
 With the answer from this question I could create a helper that could tell the distance between those two latitude and longitudes.  
-According to the answer it wouldn't be perfect, but it's close enough for my calculations.  
+According to the answer it wouldn't be perfect, but it's close enough for what I'm using.  
 
 
 
