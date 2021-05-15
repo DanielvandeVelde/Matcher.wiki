@@ -134,6 +134,12 @@ handlebarsHelpers.formatDate = ( exampleDateStringFromDatabase ) => {
 };
 ```
 
+I created some basic code to check if the profile a user was looking at was their own.  
+With this information I show an edit-button where they can edit their profile.  
+When pressed they will go to a different route where they can edit their profile information with the help of a form (and a map when javascript is enabled).  
+After pressing the 'Update' button their profile will be updated and they will be send to their new and improved profile.  
+If someone else attempts to edit someone's profile they will be send back to that users profile, if they attempt to POST information, their own information will be altered instead. (That seemed like a funny/good way to discourage that behaviour).  
+
 ### Progressive enhancement
 
 Next to that I also had the pleasure of finding a [Stack overflow question from 2008](https://stackoverflow.com/a/21623206) that helped me solve another part of progressive enhancement I had.  
