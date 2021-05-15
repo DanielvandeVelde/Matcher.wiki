@@ -19,6 +19,7 @@ For this I will point you to my [Mongoose model/User schema](https://raw.githubu
 | type        | String | Has value "Point" part of loc-object                |
 | coordinates | Array  | Holds two user-selected Numbers* part of loc-object |
 | date        | String | Date and time of creation                           |
+| likes       | Array  | Holds Strings of usernames                          |
 | salt        | String | A bunch of gibberish 🤠                             |
 | hash        | String | Password encrypted with the salt                    |
 
