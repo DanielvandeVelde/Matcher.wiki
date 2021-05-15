@@ -4,6 +4,8 @@ I'm using MongoDB for my database.
 I require different values that sometimes have their own extra server-side validation.  
 For this I will point you to my [Mongoose model/User schema](https://raw.githubusercontent.com/DanielvandeVelde/Matcher/main/models/user.js).  
 
+## Example document
+
 | Field       | Type   | Description                                         |
 |-------------|--------|-----------------------------------------------------|
 | _id         | String | automatic MongoDB unique identifier                 |
