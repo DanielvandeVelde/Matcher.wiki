@@ -31,6 +31,7 @@ I'm not using it as a formatter though, that's where Prettier comes in.
 
 I prefer [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) as my formatter.  
 Why I don't use ESLint as a formatter I don't quite know.  
+I probably have a very good reason for it though.  
 I've set it up this way a while ago and just never touched it again.  
 It might be worth checking out or moving the configurations over to ESLint.  
 Another thing to add to my TODO-list.  
