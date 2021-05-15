@@ -1,9 +1,15 @@
 ### Concept
 
 * [Concept](https://github.com/DanielvandeVelde/Matcher/wiki/Concept)
-* [Job stories](https://github.com/DanielvandeVelde/Matcher/wiki/Job%20stories)
+* [Job Stories](https://github.com/DanielvandeVelde/Matcher/wiki/Job%20Stories)
 * [Requirements](https://github.com/DanielvandeVelde/Matcher/wiki/Requirements)
 * [Wireframes](https://github.com/DanielvandeVelde/Matcher/wiki/Wireframes)
+
+###
+
+* [Text Editor](https://github.com/DanielvandeVelde/Matcher/wiki/Text%20Editor)
+* [Linters](https://github.com/DanielvandeVelde/Matcher/wiki/Linters)
+* [Deployment](https://github.com/DanielvandeVelde/Matcher/wiki/Deployment)
 
 ### Meta
 
