@@ -1,8 +1,8 @@
 # Concept
 
-I'm making a site that matches people by their preference of which area/country they want to travel to.  
+I'm making a site that matches people by their preference of which place they want to travel to.  
 This makes it so I have a clear target audience (People that like/want to travel),  
-A great way to match them by having them add a lat/long or throwing a dart on a map.  
+A great way to match them by having them add a lat/long, enter a country or throwing a dart on a map.  
 I love to travel myself so this would be a fun thing to make as well.  
 
 My first focus will be on a good page for user registration.  
