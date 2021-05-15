@@ -4,6 +4,7 @@
 * [Job Stories](https://github.com/DanielvandeVelde/Matcher/wiki/Job%20Stories)
 * [Requirements](https://github.com/DanielvandeVelde/Matcher/wiki/Requirements)
 * [Wireframes](https://github.com/DanielvandeVelde/Matcher/wiki/Wireframes)
+* [Features](https://github.com/DanielvandeVelde/Matcher/wiki/Features)
 
 ### Configuration
 
