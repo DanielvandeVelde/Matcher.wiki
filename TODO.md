@@ -5,7 +5,7 @@ From the little things to the big things.
 
 * [ ] Remove Leaflet JS and CSS from head on unneeded pages like "/home" and "login".
 * [ ] Improve input accesibility registration-page (display:none instead of visibility)
-* [ ] Implement build-scripts (gzip, minify etc.)
+* [ ] Implement build-scripts (gzip, minify, auto-prefixer, babel etc.)
 * [ ] Better CSS 
 * [ ] Proper error-handling (not only for registration-page)
 * [ ] PWA (+ improve accessibility, render-blocking etc)
