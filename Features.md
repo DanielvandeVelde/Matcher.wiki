@@ -10,12 +10,19 @@ I've divided the features over these pages:
 ## Register
 
 **Feature:** Registering a user.  
+
+<kbd>![register screen prototype](https://raw.githubusercontent.com/DanielvandeVelde/Matcher/master/docs/protoRegister.png "register screen prototype")</kbd>
+**Register screen**
+
 Registering was the first feature I really wanted to create and it became larger when the project became bigger.  
 The page itself is mostly a semantic form with a fieldset and a legend and can be viewed [here](https://github.com/DanielvandeVelde/Matcher/blob/main/views/register.hbs)  
 The form has its own requirements and will validate itself.  
 If there is any validation that needs to be done serverside it will also send a message back to the user stating the message of what went wrong.  
 
 ### Progressive enhancement
+
+<kbd>![register screen prototype no javascript](https://raw.githubusercontent.com/DanielvandeVelde/Matcher/master/docs/protoRegisterNoJS.png "register screen prototype no javascript")</kbd>
+**Register screen without JS**
 
 There is progressive enhancement where if the user has any javascript the input fields are hidden and instead a map is shown.  
 This map is made with Leaflet using Mapbox and OpenStreetMaps.  
@@ -49,6 +56,9 @@ They can then use the login-form to log-in to the application and view everythin
 ## Overview
 
 **Feature:** Viewing other users based on criteria  
+
+<kbd>![Overview screen prototype](https://raw.githubusercontent.com/DanielvandeVelde/Matcher/master/docs/hero.png "Overview screen prototype")</kbd>
+**Overview screen**
 
 The overview was the most fun to create database-wise.  
 I had never worked with Mongoose before and structuring the queries was a lot of fun.  
@@ -99,19 +109,29 @@ User.find(request).exec(() => {});
 
 That completely structures the request we're making to create the information on the overview.  
 
-To make it easier for the user with Javascript I also added a colored marker to show the user where they themselves have put the pin.  
+### Progressive enhancement
+
+Without the map the user still has the informations how many users were found and a list where they can click to view the profiles of those users.  
+To make it easier for the user with Javascript I also added a [colored marker](https://github.com/pointhi/leaflet-color-markers) to show the user where they themselves have put the pin.  
 This felt unneeded for pages like the profile, but when there are a lot of pins visible on the overview-map it would be nice to easily see where you stated you wanted to go to.  
-To add the user information to the template I concatinated that information to the current information that's being send to the templating engine:
+To add the user information to the template I concatenated that information to the current information that's being send to the templating engine:
 ```js
 const content = [req.user].concat(databaseData);
 ```
 Which put the user's data as first in the list for the overview. 
 Using the helpers I have created this first item would always be the one that would be shown in red.  
 
+The map also has the extra benefit of clicking on the markers to view the name of the user that placed it.  
+I could've added more information there but it felt like just showing the name and making it a link was enough to not make the UI/UX too cluttered or difficult.  
+When clicking on the link it will smoothly scroll you to the place in the list of that user and highlight it.  
+The user can then click it as a form of confirmation that they really want to go there.  
 
 ## Profile
 
 **Feature:** Viewing and updating a profile.
+
+<kbd>![Profile screen prototype](https://raw.githubusercontent.com/DanielvandeVelde/Matcher/master/docs/protoProfile.png "Profile screen prototype")</kbd>
+**Profile screen**
 
 When a non-user is viewing a profile they get a message stating that they need to sign-up before viewing other profiles.  
 If anyone tries to edit a profile that isn't theirs they get send back to the profile of that user.  
@@ -134,9 +154,16 @@ handlebarsHelpers.formatDate = ( exampleDateStringFromDatabase ) => {
 };
 ```
 
+<kbd>![Own profile screen prototype](https://raw.githubusercontent.com/DanielvandeVelde/Matcher/master/docs/protoOwnProfile.png "Own Profile screen prototype")</kbd>
+**Own profile screen**
+
 I created some basic code to check if the profile a user was looking at was their own.  
 With this information I show an edit-button where they can edit their profile.  
 When pressed they will go to a different route where they can edit their profile information with the help of a form (and a map when javascript is enabled).  
+
+<kbd>![Update Profile screen prototype](https://raw.githubusercontent.com/DanielvandeVelde/Matcher/master/docs/protoUpdateProfile.png "Update profile screen prototype")</kbd>
+**Update profile screen**
+
 After pressing the 'Update' button their profile will be updated and they will be send to their new and improved profile.  
 If someone else attempts to edit someone's profile they will be send back to that users profile, if they attempt to POST information, their own information will be altered instead. (That seemed like a funny/good way to discourage that behaviour).  
 
