@@ -5,8 +5,8 @@ It's always good to explain what I'm using, why I'm using it, alternatives and t
 ## Templating engine: Handlebars
 The templating engine of my choice is Handlebars.  
 This is a well thought out decision but for a rather strange reason.  
-I've used EJS before, even wrote a little tutorial on it.  
-I've used Pug before in a team project I did.   
+I've used EJS before, even wrote a [little tutorial](https://github.com/DanielvandeVelde/browser-technologies-1920/blob/master/tutorial/tutorial.md) on it.  
+I've used Pug before in a [team project](https://github.com/bazottie/strvct) I did.   
 But, I have never really used Handlebars even though I've heard a lot about it.  
 So that means this would be the perfect opportunity to try something new and see if I like it.  
 
