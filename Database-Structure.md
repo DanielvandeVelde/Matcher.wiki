@@ -20,7 +20,7 @@ For this I will point you to my [Mongoose model/User schema](https://raw.githubu
 | coordinates | Array  | Holds two user-selected Numbers* part of loc-object |
 | date        | String | Date and time of creation                           |
 | salt        | String | A bunch of gibberish 🤠                             |
-| hash        | String | Password mixed with the salt                        |
+| hash        | String | Password encrypted with the salt                    |
 
 \* First number is the longitude and has a value between -180 and 180.  
   Second number is the latitude and has a value between -90 and 90.  
