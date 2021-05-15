@@ -16,7 +16,7 @@
 * [Templating Engine](https://github.com/DanielvandeVelde/Matcher/wiki/Templating%20Engine)
 * [Database Structure](https://github.com/DanielvandeVelde/Matcher/wiki/Database%20Structure)
 
-## Client-side
+### Client-side
 
 * [Client-side](https://github.com/DanielvandeVelde/Matcher/wiki/Client-side)
 
