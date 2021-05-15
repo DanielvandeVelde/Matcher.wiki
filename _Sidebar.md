@@ -9,6 +9,7 @@
 
 * [Text Editor](https://github.com/DanielvandeVelde/Matcher/wiki/Text%20Editor)
 * [Deployment](https://github.com/DanielvandeVelde/Matcher/wiki/Deployment)
+* [Coding standards](https://github.com/DanielvandeVelde/Matcher/wiki/Coding%20standards)
 
 ### Server-side
 
