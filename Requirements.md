@@ -4,13 +4,13 @@ These requirements are created out of the Job stories I've created.
 They're in no specific order and mostly focus on the core-functionalities.  
 More scenarios will be added when more functionalities seem reasonable, when functionalities need to be split up into smaller scenarios, or when functionalities are implemented and things like error- and loading states need to be added.  
 
-**Scenario:** User wants to sign up to Matcher 
+**Scenario:** User wants to sign up to Matcher  
 *Given:* the user is not yet registered on Matcher  
 *When:* the user enters his chosen username  
 *And* and enters a password  
 *Then* he should be registered and redirected to his profile  
 
-**Scenario:** User wants to log in
+**Scenario:** User wants to log in  
 *Given:* the user is registered on Matcher   
 *When:* the user enters his username  
 *And* and enters the correct password as his password  
