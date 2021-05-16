@@ -123,3 +123,50 @@ I don't see myself implementing this since my concept isn't going this direction
 ### Eharmony
 
 <kbd>![eharmony home](https://raw.githubusercontent.com/DanielvandeVelde/Matcher/master/docs/eharmony.png "eharmony home")</kbd>
+
+Eharmony was the second website I took a look at.  
+Their homescreen (image above) is very nice since it already lets the user enter some information before moving on to the creating of their account.   
+This way the user has already entered information, made some progress and might as well finish signing up.  
+What I am missing which is great in the OKCupid website is that the slogan/tagline is just 'Start free today' which is in my opinion not a very good start.  
+The fact that it's free is nice, but it's not a reason to sign up.  
+It's also missing a small piece of information about the site, a reason to sign up.  
+Or maybe it's because they're such a well known and seen as a good website that people will sign up without needing any further explanation.  
+For my application I think it's important to state what my Unique Selling Point is and make the user interested in signing up.  
+The header is similar to that of OKCupid, the logo is on the main screen instead and logging in is the main functionality.  
+
+<kbd>![eharmony quiz](https://raw.githubusercontent.com/DanielvandeVelde/Matcher/master/docs/eharmony1.png "eharmony quiz")</kbd>
+
+#### Quiz
+Eharmony starts their signing up with a little quiz.  
+I personally am already put off by this as a first screen but I guess it's a necessary evil in finding your soulmate.  
+Calling this a quiz instead of first creating an account or registering seems a bit strange, but there's probably a good reason for this.  
+
+<kbd>![eharmony quiz continuation](https://raw.githubusercontent.com/DanielvandeVelde/Matcher/master/docs/eharmony2.png "eharmony quiz continuation")</kbd>
+
+#### Continuation quiz
+
+While feeding the algorythm information about my personal preferences there's a bar at the top moving along with the progress I'm making.  
+This is in my opinion a better solution than OKCupid had with the '1/15 questions'.  
+Even though this is more abstract and you never really know how much more you need, it feels nicer to fill a bar than to get to that 15 out of 15.  
+A big thing to note as well and OKCupid had this as well is that 1 question is shown at a time with different inputs.  
+The important parts are that it's phrased as a question and that the options are all visible at the same time.  
+
+<kbd>![eharmony register](https://raw.githubusercontent.com/DanielvandeVelde/Matcher/master/docs/eharmony3.png "eharmony register")</kbd>
+
+#### Register
+
+And finally we arrive to this behemoth of a form.  
+Since we already went through ~30 minutes (yes, that long) of entering our personal preferences and sharing our most intimate secrets with the algorythm it's time to fill out this form.  
+I think you can consider this sunken cost and for most people it's too late to turn back and they'll enter this form since they've come this far anyway.  
+This form has a lot more personal information such as ethnicity, annual income, religion and even how tall you are.  
+These have nothing to do with all the nice 'What's your ideal vacation spot?' questions the user was asked earlier.  
+
+But enough ranting about the bad, what can I take from this.  
+I really hate the clashing grey background with black text out of nowhere about entering details.  
+I'm assuming showing the form with a titel would be good enough.  
+What I like about this is the blue message stating that not all information will be shared with other users.   
+I feel like this is a nice way to show users you value privacy to some degree and that they don't have to worry of other users seeing this private information.  
+Another thing I don't like is the constant use of the asterisk everywhere.  
+All fields are apparently required, so you don't need an asterisk in front of every label, just state that the user needs to fill out every single field.  
+Small things like the 'Do you have children?' question being in a different font can be seen as a small mistake.  
+I dislike the 'Please choose' everywhere and still entering the wrong information as default on the 'Where do you live?' question.  
