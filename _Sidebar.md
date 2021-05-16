@@ -24,5 +24,5 @@
 ### Meta
 
 * [Process](https://github.com/DanielvandeVelde/Matcher/wiki/Process)
-* [Research](https://github.com/DanielvandeVelde/Matcher/wiki/Tech%20Research)
+* [Research](https://github.com/DanielvandeVelde/Matcher/wiki/Research)
 * [TODO](https://github.com/DanielvandeVelde/Matcher/wiki/TODO)
