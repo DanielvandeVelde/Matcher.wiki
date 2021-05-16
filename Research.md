@@ -92,7 +92,7 @@ I find this page one of the most difficult and weirdest decisions by OKCupid tha
 Everything in this page is grey.  
 The OKCupid logo is still visible, but since we're on the register procedure all other buttons are gone.  
 Instead of a label for the input, a question is asked from the user.   
-There's also a placeholder that tells the user what should go in that inputfield.  
+There's also a placeholder that tells the user what should go in that input-field.  
 This is a good pattern, the combination of label and placeholder is always necessary in my opinion and something that I will use in my application as well.  
 Telling the user that information that he enters in the form is sometimes used and visible to others and sometimes isn't can be very important based on the type of information the user gives.  
 
@@ -107,7 +107,7 @@ The question is still visible but after they asked me to upload a picture, there
 This is supposed to be me answering the questions (by selecting the button that applies to me).   
 I'm assuming somewhere in testing they found that this worked best to get people to answer better or more truthfully, but that's only speculation.  
 The option to skip the question is also present.  
-I'm guessing this is because these questions are for the matching-algorythm and therefore not required, just recommended for the best possible match.  
+I'm guessing this is because these questions are for the matching-algorithm and therefore not required, just recommended for the best possible match.  
 
 <kbd>![OKCupid register 3](https://raw.githubusercontent.com/DanielvandeVelde/Matcher/master/docs/okcupid3.png "OKCupid register 3")</kbd>
 
@@ -145,7 +145,7 @@ Calling this a quiz instead of first creating an account or registering seems a 
 
 #### Continuation quiz
 
-While feeding the algorythm information about my personal preferences there's a bar at the top moving along with the progress I'm making.  
+While feeding the algorithm information about my personal preferences there's a bar at the top moving along with the progress I'm making.  
 This is in my opinion a better solution than OKCupid had with the '1/15 questions'.  
 Even though this is more abstract and you never really know how much more you need, it feels nicer to fill a bar than to get to that 15 out of 15.  
 A big thing to note as well and OKCupid had this as well is that 1 question is shown at a time with different inputs.  
@@ -155,15 +155,15 @@ The important parts are that it's phrased as a question and that the options are
 
 #### Register
 
-And finally we arrive to this behemoth of a form.  
-Since we already went through ~30 minutes (yes, that long) of entering our personal preferences and sharing our most intimate secrets with the algorythm it's time to fill out this form.  
+And finally we arrive to this behemoth of a form (that I cut short).  
+Since we already went through ~30 minutes (yes, that long) of entering our personal preferences and sharing our most intimate secrets with the algorithm it's time to fill out this form.  
 I think you can consider this sunken cost and for most people it's too late to turn back and they'll enter this form since they've come this far anyway.  
 This form has a lot more personal information such as ethnicity, annual income, religion and even how tall you are.  
 These have nothing to do with all the nice 'What's your ideal vacation spot?' questions the user was asked earlier.  
 
 But enough ranting about the bad, what can I take from this.  
 I really hate the clashing grey background with black text out of nowhere about entering details.  
-I'm assuming showing the form with a titel would be good enough.  
+I'm assuming showing the form with a title would be good enough.  
 What I like about this is the blue message stating that not all information will be shared with other users.   
 I feel like this is a nice way to show users you value privacy to some degree and that they don't have to worry of other users seeing this private information.  
 Another thing I don't like is the constant use of the asterisk everywhere.  
