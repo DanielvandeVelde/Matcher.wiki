@@ -20,6 +20,13 @@ The page itself is mostly a semantic form with a fieldset and a legend and can b
 The form has its own requirements and will validate itself.  
 If there is any validation that needs to be done serverside it will also send a message back to the user stating the message of what went wrong.  
 
+<kbd>![register help screen prototype](https://raw.githubusercontent.com/DanielvandeVelde/Matcher/master/docs/protoRegisterHelp.png "register help screen prototype")</kbd>
+**Register screen**
+
+Register also has a feature to remind the user that a password needs to be unique.  
+I thought of adding more, since I liked seeing that in my research but I didn't have any good places except for on the password label.   
+Other fields like e-mail wouldnt need a reminder what an e-mail looks like and would get validated by the input & form themselves.  
+
 ### Progressive enhancement
 
 <kbd>![register screen prototype no javascript](https://raw.githubusercontent.com/DanielvandeVelde/Matcher/master/docs/protoRegisterNoJS.png "register screen prototype no javascript")</kbd>
@@ -131,7 +138,7 @@ The user can then click it as a form of confirmation that they really want to go
 
 **Feature:** Viewing and updating a profile.
 
-<kbd>![Profile screen prototype](https://raw.githubusercontent.com/DanielvandeVelde/Matcher/master/docs/protoProfile.png "Profile screen prototype")</kbd>
+<kbd>![Profile screen 1 prototype](https://raw.githubusercontent.com/DanielvandeVelde/Matcher/master/docs/protoProfile1.png "Profile screen 1 prototype")</kbd>
 **Profile screen**
 
 When a non-user is viewing a profile they get a message stating that they need to sign-up before viewing other profiles.  
@@ -209,5 +216,31 @@ According to the answer it wouldn't be perfect, but it's close enough for what I
 
 ## Matches
 
+<kbd>![Profile screen prototype](https://raw.githubusercontent.com/DanielvandeVelde/Matcher/master/docs/protoProfile1.png "Profile screen prototype")</kbd>
+**Ask Profile screen**
 
+When viewing the profile of an other user the user will be presented with an option to 'Ask to send messages".   
+Once pressed the user will be put in the 'liked' list of that user.  
+That user is then able to view the other user in their 'matches' and can choose to either accept this request or ignore it.  
 
+<kbd>![Profile screen prototype](https://raw.githubusercontent.com/DanielvandeVelde/Matcher/master/docs/protoProfile2.png "Profile screen prototype")</kbd>
+**Retract Profile screen**
+
+If the viewing user has liked the profile of a user without any reciprocation the button will say 'retract request'.  
+This is so if the user changes their mind, they can always retract their request and not show up for the user.  
+
+<kbd>![Profile screen prototype](https://raw.githubusercontent.com/DanielvandeVelde/Matcher/master/docs/protoProfile3.png "Profile screen prototype")</kbd>
+**Accept Profile screen**
+
+Once a user views the profile of a user that has already liked them but they haven't accepted yet they will see this screen.  
+A big green button is visible to show something out of the ordinary.  
+The user can then choose to accept the match or ignore it.  
+
+<kbd>![Profile screen prototype](https://raw.githubusercontent.com/DanielvandeVelde/Matcher/master/docs/protoProfile4.png "Profile screen prototype")</kbd>
+**Match Profile screen**
+
+Once both users have accepted both users will see the other's e-mail on their profile.  
+This button links to their e-mail program of choice and let them send messages to eachother.  
+With more time I would've loved to make this a chat function, but for now e-mail will do.  
+Under the big e-mail button there's a red button to remove the match.  
+This will be a removal from one side and if one user removes the other they will see the green 'accept' button for if they change their mind.  
