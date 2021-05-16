@@ -6,6 +6,7 @@ I've divided the features over these pages:
 * [Register](#Register)
 * [Overview](#Overview)
 * [Profile](#Profile)
+* [Matches](#Matches)
 
 ## Register
 
@@ -205,6 +206,8 @@ Next to that I also had the pleasure of finding a [Stack overflow question from 
 I wanted to tell the viewer of a profile what spot that user had picked to go to.  
 With the answer from this question I could create a helper that could tell the distance between those two latitude and longitudes.  
 According to the answer it wouldn't be perfect, but it's close enough for what I'm using.  
+
+## Matches
 
 
 
