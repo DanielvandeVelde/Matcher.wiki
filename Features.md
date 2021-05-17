@@ -216,6 +216,20 @@ According to the answer it wouldn't be perfect, but it's close enough for what I
 
 ## Matches
 
+Matching was a feature I wanted and quickly added in the last week.  
+It's far from perfect in coding, but it works nicely in usage.  
+If I had more time I'd love to refactor the code and showcase it here, for now... I'm still a bit ashamed.  
+
+<kbd>![Matches screen prototype](https://raw.githubusercontent.com/DanielvandeVelde/Matcher/master/docs/protoMatches.png "Matches screen prototype")</kbd>
+**Matches screen**
+
+This is the overview for all the matches.  
+It's very similar to the overview, because why change a winning formula?  
+This shows all the users that wants to match with the handsome user thats viewing this screen.  
+Unlike the overview this one shows all users, no matter how far away they are.  
+So even if a user changes their pin, they will still show up here.  
+how matching on the profile I will discuss in this next screen.  
+
 <kbd>![Profile screen prototype](https://raw.githubusercontent.com/DanielvandeVelde/Matcher/master/docs/protoProfile1.png "Profile screen prototype")</kbd>
 **Ask Profile screen**
 
